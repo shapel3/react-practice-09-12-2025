@@ -5,6 +5,7 @@ import { mdiWhiteBalanceSunny, mdiWeatherNight } from '@mdi/js';
 import CONSTANTS from '../../constants'
 import { withTheme, withUserAccount } from '../HOCs'
 import styles from './Header.module.scss'
+import Menu from '../Menu/Menu';
 
 
 const Header = (props) => {
@@ -15,6 +16,7 @@ const Header = (props) => {
     [styles['dark']]: theme === CONSTANTS.THEME.DARK,} )
     return (
       <header className={headerClasses}>
+        <Menu/>
         <p>Hi! {firstName} {lastName}</p>
     <span onClick={changeTheme} className={styles.themeBtn}>
         {theme === CONSTANTS.THEME.LIGHT ? (

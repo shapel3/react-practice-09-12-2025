@@ -1,0 +1,15 @@
+import{ useContext} from 'react';
+import { UserAccountContext} from '../../contexts'
+
+const Profileinfo = () => {
+    const user = useContext(UserAccountContext);
+    return (
+        <article>
+            <h2>Information</h2>
+            <p>first name: {user.firstName}</p>
+            <p>last name: {user.lastName}</p>
+        </article>
+    );
+}
+
+export default Profileinfo;
